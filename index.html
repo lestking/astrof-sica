@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Quiz Termodinâmica Astronomia</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0f2a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #121a3a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #000;
+}
+
+h1 {
+    text-align: center;
+    color: #4dd0e1;
+}
+
+.question {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.options label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+button {
+    background: #4dd0e1;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #26c6da;
+}
+
+#result {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Quiz: Termodinâmica na Astronomia</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<p>1. Qual lei da termodinâmica explica a impossibilidade de uma estrela converter 100% de energia em trabalho útil?</p>
+<div class="options">
+<label><input type="radio" name="q1" value="a"> Lei Zeroth</label>
+<label><input type="radio" name="q1" value="b"> Primeira Lei</label>
+<label><input type="radio" name="q1" value="c"> Segunda Lei</label>
+<label><input type="radio" name="q1" value="d"> Terceira Lei</label>
+</div>
+</div>
+
+<div class="question">
+<p>2. O colapso gravitacional de uma nebulosa está diretamente relacionado a qual princípio?</p>
+<div class="options">
+<label><input type="radio" name="q2" value="a"> Conservação da energia</label>
+<label><input type="radio" name="q2" value="b"> Entropia sempre diminui</label>
+<label><input type="radio" name="q2" value="c"> Temperatura absoluta negativa</label>
+<label><input type="radio" name="q2" value="d"> Equilíbrio químico estelar</label>
+</div>
+</div>
+
+<div class="question">
+<p>3. O aumento de entropia no universo sugere que ele tende a:</p>
+<div class="options">
+<label><input type="radio" name="q3" value="a"> Contrair infinitamente</label>
+<label><input type="radio" name="q3" value="b"> Evoluir para equilíbrio térmico</label>
+<label><input type="radio" name="q3" value="c"> Produzir mais energia útil</label>
+<label><input type="radio" name="q3" value="d"> Diminuir temperatura central das estrelas</label>
+</div>
+</div>
+
+<div class="question">
+<p>4. Qual fenômeno estelar viola a ideia clássica de entropia local?</p>
+<div class="options">
+<label><input type="radio" name="q4" value="a"> Formação de buracos negros</label>
+<label><input type="radio" name="q4" value="b"> Formação de estrelas a partir de nuvens moleculares</label>
+<label><input type="radio" name="q4" value="c"> Expansão do universo</label>
+<label><input type="radio" name="q4" value="d"> Radiação cósmica de fundo</label>
+</div>
+</div>
+
+<div class="question">
+<p>5. A radiação de Hawking está relacionada principalmente a:</p>
+<div class="options">
+<label><input type="radio" name="q5" value="a"> Conservação de massa</label>
+<label><input type="radio" name="q5" value="b"> Termodinâmica de buracos negros</label>
+<label><input type="radio" name="q5" value="c"> Reações nucleares solares</label>
+<label><input type="radio" name="q5" value="d"> Expansão cósmica acelerada</label>
+</div>
+</div>
+
+<div class="question">
+<p>6. A Segunda Lei da Termodinâmica no universo implica que:</p>
+<div class="options">
+<label><input type="radio" name="q6" value="a"> Energia total aumenta</label>
+<label><input type="radio" name="q6" value="b"> Entropia total tende a aumentar</label>
+<label><input type="radio" name="q6" value="c"> Massa é criada constantemente</label>
+<label><input type="radio" name="q6" value="d"> Gravidade desaparece no tempo</label>
+</div>
+</div>
+
+<div class="question">
+<p>7. O processo de fusão nuclear em estrelas depende diretamente de:</p>
+<div class="options">
+<label><input type="radio" name="q7" value="a"> Baixa pressão</label>
+<label><input type="radio" name="q7" value="b"> Alta entropia inicial</label>
+<label><input type="radio" name="q7" value="c"> Alta temperatura e pressão</label>
+<label><input type="radio" name="q7" value="d"> Ausência de gravidade</label>
+</div>
+</div>
+
+<div class="question">
+<p>8. Um buraco negro pode ser descrito termodinamicamente como:</p>
+<div class="options">
+<label><input type="radio" name="q8" value="a"> Sistema de entropia zero</label>
+<label><input type="radio" name="q8" value="b"> Sistema de entropia máxima local</label>
+<label><input type="radio" name="q8" value="c"> Sistema sem energia</label>
+<label><input type="radio" name="q8" value="d"> Sistema fora das leis físicas</label>
+</div>
+</div>
+
+<div class="question">
+<p>9. A Primeira Lei da Termodinâmica no contexto estelar é equivalente a:</p>
+<div class="options">
+<label><input type="radio" name="q9" value="a"> Conservação de energia</label>
+<label><input type="radio" name="q9" value="b"> Expansão do universo</label>
+<label><input type="radio" name="q9" value="c"> Decaimento radioativo</label>
+<label><input type="radio" name="q9" value="d"> Gravidade quântica</label>
+</div>
+</div>
+
+<div class="question">
+<p>10. O “morte térmica do universo” está associada a:</p>
+<div class="options">
+<label><input type="radio" name="q10" value="a"> Energia infinita</label>
+<label><input type="radio" name="q10" value="b"> Entropia máxima</label>
+<label><input type="radio" name="q10" value="c"> Colapso gravitacional total</label>
+<label><input type="radio" name="q10" value="d"> Formação de novas galáxias</label>
+</div>
+</div>
+
+<div class="question">
+<p>11. A radiação cósmica de fundo indica:</p>
+<div class="options">
+<label><input type="radio" name="q11" value="a"> Universo em contração</label>
+<label><input type="radio" name="q11" value="b"> Estado térmico inicial do universo</label>
+<label><input type="radio" name="q11" value="c"> Falha da gravidade</label>
+<label><input type="radio" name="q11" value="d"> Energia escura dominante</label>
+</div>
+</div>
+
+<div class="question">
+<p>12. Em uma estrela, a pressão interna é equilibrada por:</p>
+<div class="options">
+<label><input type="radio" name="q12" value="a"> Força nuclear forte</label>
+<label><input type="radio" name="q12" value="b"> Pressão gravitacional externa</label>
+<label><input type="radio" name="q12" value="c"> Energia escura</label>
+<label><input type="radio" name="q12" value="d"> Magnetismo solar apenas</label>
+</div>
+</div>
+
+<div class="question">
+<p>13. A entropia de um sistema isolado no universo tende a:</p>
+<div class="options">
+<label><input type="radio" name="q13" value="a"> Diminuir</label>
+<label><input type="radio" name="q13" value="b"> Permanecer constante</label>
+<label><input type="radio" name="q13" value="c"> Aumentar</label>
+<label><input type="radio" name="q13" value="d"> Oscilar aleatoriamente</label>
+</div>
+</div>
+
+<div class="question">
+<p>14. O processo de formação de galáxias envolve principalmente:</p>
+<div class="options">
+<label><input type="radio" name="q14" value="a"> Redução de entropia global</label>
+<label><input type="radio" name="q14" value="b"> Aumento local de ordem com aumento global de entropia</label>
+<label><input type="radio" name="q14" value="c"> Violação da termodinâmica</label>
+<label><input type="radio" name="q14" value="d"> Ausência de gravidade</label>
+</div>
+</div>
+
+<div class="question">
+<p>15. A energia escura influencia a termodinâmica cósmica ao:</p>
+<div class="options">
+<label><input type="radio" name="q15" value="a"> Reduzir entropia</label>
+<label><input type="radio" name="q15" value="b"> Acelerar expansão do universo</label>
+<label><input type="radio" name="q15" value="c"> Parar fusão nuclear</label>
+<label><input type="radio" name="q15" value="d"> Criar buracos negros diretamente</label>
+</div>
+</div>
+
+<button type="button" onclick="verificar()">Finalizar Quiz</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+function verificar() {
+    const respostas = {
+        q1: "c",
+        q2: "a",
+        q3: "b",
+        q4: "b",
+        q5: "b",
+        q6: "b",
+        q7: "c",
+        q8: "b",
+        q9: "a",
+        q10: "b",
+        q11: "b",
+        q12: "b",
+        q13: "c",
+        q14: "b",
+        q15: "b"
+    };
+
+    let pontos = 0;
+
+    for (let q in respostas) {
+        const opcao = document.querySelector(`input[name="${q}"]:checked`);
+        if (opcao && opcao.value === respostas[q]) {
+            pontos++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        `Você acertou <b>${pontos}</b> de 15 questões.`;
+}
+</script>
+
+</body>
+</html>
